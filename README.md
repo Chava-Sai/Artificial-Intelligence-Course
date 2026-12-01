@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Prepared so far: Day 1 – Day 51** (Modules 1–3 complete · Module 4: Deep Learning continues)
+**Prepared so far: Day 1 – Day 52** (Modules 1–3 complete · Module 4: Deep Learning continues)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -1884,6 +1884,21 @@ The 35-slide visual lesson follows a dropout mask and a complete batch normaliza
 | Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-51-Dropout-and-Batch-Normalization/Day51_Teaching_Notebook.ipynb) |
 | Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-51-Dropout-and-Batch-Normalization/Day51_Practice_Questions.ipynb) |
 | Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-51-Dropout-and-Batch-Normalization/Day51_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 52 — Early Stopping and Callbacks
+
+The 30-slide lesson traces validation loss, a six-epoch patience calculation, best-weight restoration, and the different jobs of EarlyStopping, ModelCheckpoint, and ReduceLROnPlateau. It includes Keras and PyTorch workflows and explains why two callbacks may select different epochs when their improvement thresholds differ. The teaching notebook extends the two-moons classifier with a train/validation/test split and a monitored PyTorch loop. Separate notebooks provide 12 practice tasks and worked solutions.
+
+📁 [`Day-52-Early-Stopping-and-Callbacks`](Day-52-Early-Stopping-and-Callbacks)
+
+| File | |
+|---|---|
+| [Slides (PDF)](Day-52-Early-Stopping-and-Callbacks/Day52_Early_Stopping_and_Callbacks.pdf) · [PowerPoint with transitions](Day-52-Early-Stopping-and-Callbacks/Day52_Early_Stopping_and_Callbacks.pptx) | |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-52-Early-Stopping-and-Callbacks/Day52_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-52-Early-Stopping-and-Callbacks/Day52_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-52-Early-Stopping-and-Callbacks/Day52_Practice_Solutions.ipynb) — share after class |
 
 ---
 
