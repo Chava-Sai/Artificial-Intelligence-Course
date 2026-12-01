@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Covered so far: Day 1 – Day 50** (Modules 1–3 complete · Module 4: Deep Learning begins)
+**Prepared so far: Day 1 – Day 51** (Modules 1–3 complete · Module 4: Deep Learning continues)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -1869,6 +1869,21 @@ Follow each parameter update from the gradient to the new weights. The 41-slide 
 | Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-50-Optimizers-and-Learning-Rate-Scheduling/Day50_Teaching_Notebook.ipynb) |
 | Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-50-Optimizers-and-Learning-Rate-Scheduling/Day50_Practice_Questions.ipynb) |
 | Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-50-Optimizers-and-Learning-Rate-Scheduling/Day50_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 51 — Dropout and Batch Normalization
+
+The 35-slide visual lesson follows a dropout mask and a complete batch normalization calculation from input to output, with formulas, diagrams, train/eval behavior, running statistics, practical PyTorch blocks, and a fair comparison workflow. The teaching notebook uses the two-moons classifier from Days 49–50 to compare baseline, dropout, batch normalization, and both. Separate practice and solution notebooks cover 12 tasks. Planned for the next class on Monday, November 30.
+
+📁 [`Day-51-Dropout-and-Batch-Normalization`](Day-51-Dropout-and-Batch-Normalization)
+
+| File | |
+|---|---|
+| [Slides (PDF)](Day-51-Dropout-and-Batch-Normalization/Day51_Dropout_and_Batch_Normalization.pdf) · [PowerPoint with transitions](Day-51-Dropout-and-Batch-Normalization/Day51_Dropout_and_Batch_Normalization.pptx) | |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-51-Dropout-and-Batch-Normalization/Day51_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-51-Dropout-and-Batch-Normalization/Day51_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-51-Dropout-and-Batch-Normalization/Day51_Practice_Solutions.ipynb) — share after class |
 
 ---
 
