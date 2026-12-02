@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Prepared so far: Day 1 – Day 52** (Modules 1–3 complete · Module 4: Deep Learning continues)
+**Prepared so far: Day 1 – Day 53** (Modules 1–3 complete · Module 4: Deep Learning continues)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -1899,6 +1899,21 @@ The 30-slide lesson traces validation loss, a six-epoch patience calculation, be
 | Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-52-Early-Stopping-and-Callbacks/Day52_Teaching_Notebook.ipynb) |
 | Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-52-Early-Stopping-and-Callbacks/Day52_Practice_Questions.ipynb) |
 | Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-52-Early-Stopping-and-Callbacks/Day52_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 53 — Convolution and Pooling Operations
+
+The 52-slide visual lesson begins with individual pixel squares, 0–255 grayscale values, RGB channels, and image tensor layouts. It explains stride, padding, feature maps, filter parameters, max and average pooling, and a complete CNN shape trace. An end-of-lesson slide-by-slide animation follows the same kernel through all nine input windows, showing each calculation and filling the matching output cell. Editable diagrams and image feature maps accompany the formulas. The teaching notebook reproduces the calculations with NumPy and PyTorch; separate notebooks provide 15 practice tasks and worked solutions.
+
+📁 [`Day-53-Convolution-and-Pooling-Operations`](Day-53-Convolution-and-Pooling-Operations)
+
+| File | |
+|---|---|
+| [Slides (PDF)](Day-53-Convolution-and-Pooling-Operations/Day53_Convolution_and_Pooling_Operations.pdf) · [PowerPoint with transitions](Day-53-Convolution-and-Pooling-Operations/Day53_Convolution_and_Pooling_Operations.pptx) | |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-53-Convolution-and-Pooling-Operations/Day53_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-53-Convolution-and-Pooling-Operations/Day53_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-53-Convolution-and-Pooling-Operations/Day53_Practice_Solutions.ipynb) — share after class |
 
 ---
 
