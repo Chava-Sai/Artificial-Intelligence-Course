@@ -1919,7 +1919,7 @@ The 52-slide visual lesson begins with individual pixel squares, 0–255 graysca
 
 ### Day 54 — CNN Architectures: LeNet, VGG, ResNet
 
-The 44-slide visual lesson follows complete tensor shapes through LeNet-5, VGG-16, and ResNet-34. Original LeNet subsampling, partial C3 connections, and Gaussian output are distinguished from a simpler PyTorch classroom version. VGG-16 diagrams explain its five-block 3 × 3 design, receptive field and large classifier. ResNet-34 diagrams trace its identity shortcut, numeric residual addition, projection shortcut, gradient path, and four stages. The teaching notebook calculates dimensions, runs a simplified LeNet and residual block, and inspects the full VGG-16 and ResNet-34 model shapes. Practice and worked solution notebooks cover 15 tasks.
+The 67-slide visual lesson follows complete tensor shapes through LeNet-5, VGG-16, and ResNet-34, with worked calculations beside the diagrams. Students multiply a 5 × 5 LeNet patch by its filter weights, calculate average pooling and every layer size, then trace two VGG filters over a 5 × 5 region and calculate block shapes and parameters. A ResNet example derives the residual values from two teaching convolutions before a three-slide replay adds feature maps and applies ReLU. It also calculates a 1 × 1 projection, stem sizes, global average and final score. The teaching notebook reproduces these calculations, runs a simplified LeNet and residual block, and inspects full VGG-16 and ResNet-34 shapes. Practice and worked solution notebooks cover 23 tasks. Original LeNet subsampling, partial C3 connections, and Gaussian output remain distinct from the classroom PyTorch version.
 
 📁 [`Day-54-CNN-Architectures-LeNet-VGG-ResNet`](Day-54-CNN-Architectures-LeNet-VGG-ResNet)
 
