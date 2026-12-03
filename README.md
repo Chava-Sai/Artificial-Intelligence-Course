@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Prepared so far: Day 1 – Day 53** (Modules 1–3 complete · Module 4: Deep Learning continues)
+**Prepared so far: Day 1 – Day 54** (Modules 1–3 complete · Module 4: Deep Learning continues)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -1914,6 +1914,21 @@ The 52-slide visual lesson begins with individual pixel squares, 0–255 graysca
 | Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-53-Convolution-and-Pooling-Operations/Day53_Teaching_Notebook.ipynb) |
 | Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-53-Convolution-and-Pooling-Operations/Day53_Practice_Questions.ipynb) |
 | Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-53-Convolution-and-Pooling-Operations/Day53_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 54 — CNN Architectures: LeNet, VGG, ResNet
+
+The 44-slide visual lesson follows complete tensor shapes through LeNet-5, VGG-16, and ResNet-34. Original LeNet subsampling, partial C3 connections, and Gaussian output are distinguished from a simpler PyTorch classroom version. VGG-16 diagrams explain its five-block 3 × 3 design, receptive field and large classifier. ResNet-34 diagrams trace its identity shortcut, numeric residual addition, projection shortcut, gradient path, and four stages. The teaching notebook calculates dimensions, runs a simplified LeNet and residual block, and inspects the full VGG-16 and ResNet-34 model shapes. Practice and worked solution notebooks cover 15 tasks.
+
+📁 [`Day-54-CNN-Architectures-LeNet-VGG-ResNet`](Day-54-CNN-Architectures-LeNet-VGG-ResNet)
+
+| File | |
+|---|---|
+| [Slides (PDF)](Day-54-CNN-Architectures-LeNet-VGG-ResNet/Day54_CNN_Architectures_LeNet_VGG_ResNet.pdf) · [PowerPoint with transitions](Day-54-CNN-Architectures-LeNet-VGG-ResNet/Day54_CNN_Architectures_LeNet_VGG_ResNet.pptx) | |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-54-CNN-Architectures-LeNet-VGG-ResNet/Day54_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-54-CNN-Architectures-LeNet-VGG-ResNet/Day54_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-54-CNN-Architectures-LeNet-VGG-ResNet/Day54_Practice_Solutions.ipynb) — share after class |
 
 ---
 
