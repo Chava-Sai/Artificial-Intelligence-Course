@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Prepared so far: Day 1 – Day 54** (Modules 1–3 complete · Module 4: Deep Learning continues)
+**Prepared so far: Day 1 – Day 55** (Modules 1–3 complete · Module 4: Deep Learning continues)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -1933,10 +1933,26 @@ The 40-slide visual lesson follows complete tensor shapes through LeNet-5, VGG-1
 ---
 
 
+### Day 55 — Building a CNN for Image Classification
+
+The 40-slide lesson uses actual photos from the filtered Cats and Dogs dataset to show labels, pixel values, resizing, batching and training-only augmentation. Worked diagrams trace a filter over a grid, follow the image through three CNN blocks, calculate convolution parameters, global averages, logits and binary loss, then explain validation, early stopping and held-out evaluation. Illustrative calculations are labeled; the deck does not claim a training result. The PyTorch teaching notebook downloads the dataset, shows the photos before and after preprocessing, makes a stratified 1,600/400 training/validation split, trains a CNN from scratch, plots measured curves, evaluates the separate 1,000-photo test set, displays predictions and errors, and visualizes learned feature maps. Practice questions and worked solutions cover 15 tasks, including three PyTorch coding exercises.
+
+📁 [`Day-55-Building-a-CNN-for-Image-Classification`](Day-55-Building-a-CNN-for-Image-Classification)
+
+| File | |
+|---|---|
+| [Slides (PDF)](Day-55-Building-a-CNN-for-Image-Classification/Day55_Building_a_CNN_for_Image_Classification.pdf) · [PowerPoint with transitions](Day-55-Building-a-CNN-for-Image-Classification/Day55_Building_a_CNN_for_Image_Classification.pptx) | |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-55-Building-a-CNN-for-Image-Classification/Day55_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-55-Building-a-CNN-for-Image-Classification/Day55_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-55-Building-a-CNN-for-Image-Classification/Day55_Practice_Solutions.ipynb) — share after class |
+
+---
+
+
 ## Working with the notebooks
 
 **Open in Colab** — click any badge above. Colab loads the notebook straight from this
-repository; nothing is installed and nothing is downloaded.
+repository; Colab downloads any datasets needed by that lesson.
 
 **Save your own copy before you start working.** In Colab: `File → Save a copy in Drive`.
 Otherwise your edits are lost when the tab closes.
