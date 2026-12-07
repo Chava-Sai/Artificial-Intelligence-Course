@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Prepared so far: Day 1 – Day 55** (Modules 1–3 complete · Module 4: Deep Learning continues)
+**Prepared so far: Day 1 – Day 56** (Modules 1–3 complete · Module 4: Deep Learning continues)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -1945,6 +1945,21 @@ The 40-slide lesson uses actual photos from the filtered Cats and Dogs dataset t
 | Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-55-Building-a-CNN-for-Image-Classification/Day55_Teaching_Notebook.ipynb) |
 | Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-55-Building-a-CNN-for-Image-Classification/Day55_Practice_Questions.ipynb) |
 | Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-55-Building-a-CNN-for-Image-Classification/Day55_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 56 — RNN Basics and the Vanishing Gradient Problem
+
+The 40-slide visual lesson unfolds one recurrent cell into a sequence, advances the hidden state one word at a time, and works through a three-step tanh calculation with actual values. A second sequence of slides traces gradients backward through time. Chain-rule products, a measured 0.5-per-link decay, tanh saturation, exploding gradients and clipping explain why distant inputs can be hard to learn. The teaching notebook reproduces the state diagram, checks a manual RNN against PyTorch, trains a short synthetic sequence classifier, and uses autograd to verify gradient decay. Practice and worked solutions contain 14 questions.
+
+📁 [`Day-56-RNN-Basics-and-Vanishing-Gradients`](Day-56-RNN-Basics-and-Vanishing-Gradients)
+
+| File | |
+|---|---|
+| [Slides (PDF)](Day-56-RNN-Basics-and-Vanishing-Gradients/Day56_RNN_Basics_and_Vanishing_Gradients.pdf) · [PowerPoint with step-by-step transitions](Day-56-RNN-Basics-and-Vanishing-Gradients/Day56_RNN_Basics_and_Vanishing_Gradients.pptx) | |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-56-RNN-Basics-and-Vanishing-Gradients/Day56_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-56-RNN-Basics-and-Vanishing-Gradients/Day56_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-56-RNN-Basics-and-Vanishing-Gradients/Day56_Practice_Solutions.ipynb) — share after class |
 
 ---
 
