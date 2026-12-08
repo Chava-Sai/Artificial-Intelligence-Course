@@ -1,3 +1,4 @@
 .DS_Store
 Day-55-Building-a-CNN-for-Image-Classification/day55_data/
 Day-55-Building-a-CNN-for-Image-Classification/day55_cats_dogs_best.pt
+generated_images/

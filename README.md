@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Prepared so far: Day 1 – Day 56** (Modules 1–3 complete · Module 4: Deep Learning continues)
+**Prepared so far: Day 1 – Day 57** (Modules 1–3 complete · Module 4: Deep Learning continues)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -1960,6 +1960,22 @@ The 40-slide visual lesson unfolds one recurrent cell into a sequence, advances 
 | Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-56-RNN-Basics-and-Vanishing-Gradients/Day56_Teaching_Notebook.ipynb) |
 | Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-56-RNN-Basics-and-Vanishing-Gradients/Day56_Practice_Questions.ipynb) |
 | Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-56-RNN-Basics-and-Vanishing-Gradients/Day56_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 57 — LSTM and GRU Architectures
+
+The 40-slide lesson builds each gate from the previous RNN lesson. Original diagrams trace the LSTM cell state and hidden state, then show forget, input, candidate and output operations one step at a time. A scalar example calculates 0.8 of prior cell memory through to a new cell value of 0.5 and hidden output of about 0.2773. The GRU section separately traces reset, candidate and update paths to a new hidden state of 0.5, using PyTorch's update-gate convention. Equations are rendered clearly beside the diagrams, with parameter counts, tensor shapes and implementation examples. The teaching notebook uses a small generated sequence dataset to show the direct PyTorch workflow: inspect data, build an LSTM, train, test, and swap in a GRU. The practice notebook and solutions repeat that simple workflow without gate arithmetic.
+
+📁 [`Day-57-LSTM-and-GRU-Architectures`](Day-57-LSTM-and-GRU-Architectures)
+
+| File | Link |
+|---|---|
+| PowerPoint with step-by-step reveals | [Download PPTX](Day-57-LSTM-and-GRU-Architectures/Day57_LSTM_and_GRU_Architectures.pptx) |
+| Compressed slides | [Download PDF](Day-57-LSTM-and-GRU-Architectures/Day57_LSTM_and_GRU_Architectures.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-57-LSTM-and-GRU-Architectures/Day57_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-57-LSTM-and-GRU-Architectures/Day57_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-57-LSTM-and-GRU-Architectures/Day57_Practice_Solutions.ipynb) — share after class |
 
 ---
 
