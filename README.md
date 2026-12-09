@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Prepared so far: Day 1 – Day 57** (Modules 1–3 complete · Module 4: Deep Learning continues)
+**Prepared so far: Day 1 – Day 58** (Modules 1–3 complete · Module 4: Deep Learning continues)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -1976,6 +1976,22 @@ The 40-slide lesson builds each gate from the previous RNN lesson. Original diag
 | Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-57-LSTM-and-GRU-Architectures/Day57_Teaching_Notebook.ipynb) |
 | Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-57-LSTM-and-GRU-Architectures/Day57_Practice_Questions.ipynb) |
 | Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-57-LSTM-and-GRU-Architectures/Day57_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 58 — Tokenization, Stemming and Lemmatization
+
+The 34-slide lesson starts with characters and token boundaries, then reveals each step of tokenizing a sentence. Editable diagrams compare word, character and illustrative subword tokens; trace suffix changes such as `studies → studi`; and show why grammatical role changes the lemma of `saw`. A complete sentence maps each original token to its lemma. The teaching and practice notebooks use NLTK directly on a small text dataset, with short worked solutions.
+
+📁 [`Day-58-Tokenization-Stemming-and-Lemmatization`](Day-58-Tokenization-Stemming-and-Lemmatization)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-58-Tokenization-Stemming-and-Lemmatization/Day58_Tokenization_Stemming_and_Lemmatization.pptx) |
+| Compressed slides | [Download PDF](Day-58-Tokenization-Stemming-and-Lemmatization/Day58_Tokenization_Stemming_and_Lemmatization.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-58-Tokenization-Stemming-and-Lemmatization/Day58_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-58-Tokenization-Stemming-and-Lemmatization/Day58_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-58-Tokenization-Stemming-and-Lemmatization/Day58_Practice_Solutions.ipynb) — share after class |
 
 ---
 
