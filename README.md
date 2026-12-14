@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Prepared so far: Day 1 – Day 58** (Modules 1–3 complete · Module 4: Deep Learning continues)
+**Prepared so far: Day 1 – Day 61** (Modules 1–3 complete · deep learning and NLP lessons continue)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -1795,7 +1795,7 @@ Principal Component Analysis: finding directions of greatest variance, scaling b
 
 ---
 
-## Module 4 — Deep Learning
+## Module 4 — Deep Learning and Natural Language Processing
 
 ### Day 46 — Deep Learning Begins: One Neuron and the Perceptron
 
@@ -1992,6 +1992,54 @@ The 34-slide lesson starts with characters and token boundaries, then reveals ea
 | Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-58-Tokenization-Stemming-and-Lemmatization/Day58_Teaching_Notebook.ipynb) |
 | Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-58-Tokenization-Stemming-and-Lemmatization/Day58_Practice_Questions.ipynb) |
 | Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-58-Tokenization-Stemming-and-Lemmatization/Day58_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 59 — Stopword Removal and Text Cleaning
+
+The 31-slide lesson follows a messy review through HTML extraction, whitespace and case normalization, tokenization, and optional stopword filtering. Editable diagrams show exactly what each step changes. Examples explain why negation, prices, question words and punctuation can matter, and why a reviewed stopword list is safer than blind removal. The teaching notebook uses only Python's standard library on a small review dataset. Practice and solutions repeat the cleaning workflow with printed intermediate outputs.
+
+📁 [`Day-59-Stopword-Removal-and-Text-Cleaning`](Day-59-Stopword-Removal-and-Text-Cleaning)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-59-Stopword-Removal-and-Text-Cleaning/Day59_Stopword_Removal_and_Text_Cleaning.pptx) |
+| Compressed slides | [Download PDF](Day-59-Stopword-Removal-and-Text-Cleaning/Day59_Stopword_Removal_and_Text_Cleaning.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-59-Stopword-Removal-and-Text-Cleaning/Day59_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-59-Stopword-Removal-and-Text-Cleaning/Day59_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-59-Stopword-Removal-and-Text-Cleaning/Day59_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 60 — Bag of Words and TF-IDF
+
+The 34-slide lesson uses three short documents and a fixed six-word vocabulary. Editable matrices reveal every Bag of Words count and document frequency. The TF-IDF section follows scikit-learn's smoothed IDF formula and L2 normalization, calculating the D1 row from individual weights through its row length. A query example uses the fitted vocabulary, while comparison slides explain sparse entries, lost word order and train/test leakage. The teaching and practice notebooks use `CountVectorizer` and `TfidfVectorizer` directly on the same corpus, with runnable worked solutions.
+
+📁 [`Day-60-Bag-of-Words-and-TF-IDF`](Day-60-Bag-of-Words-and-TF-IDF)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-60-Bag-of-Words-and-TF-IDF/Day60_Bag_of_Words_and_TF_IDF.pptx) |
+| Compressed slides | [Download PDF](Day-60-Bag-of-Words-and-TF-IDF/Day60_Bag_of_Words_and_TF_IDF.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-60-Bag-of-Words-and-TF-IDF/Day60_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-60-Bag-of-Words-and-TF-IDF/Day60_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-60-Bag-of-Words-and-TF-IDF/Day60_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 61 — Word2Vec and GloVe Embeddings
+
+The 36-slide lesson uses one three-sentence corpus to reveal Word2Vec's sliding context window, directed skip-gram pairs, vector lookup, dot products, softmax, negative sampling and CBOW. The GloVe section builds the exact co-occurrence matrix sentence by sentence, then connects a count to its log target and weighted objective. Editable diagrams and speaker notes support first-time learners. The notebooks train a small Word2Vec model with Gensim and optionally load pretrained GloVe vectors; practice and solutions use the same corpus.
+
+📁 [Day-61-Word2Vec-and-GloVe-Embeddings](Day-61-Word2Vec-and-GloVe-Embeddings)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-61-Word2Vec-and-GloVe-Embeddings/Day61_Word2Vec_and_GloVe_Embeddings.pptx) |
+| Compressed slides | [Download PDF](Day-61-Word2Vec-and-GloVe-Embeddings/Day61_Word2Vec_and_GloVe_Embeddings.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-61-Word2Vec-and-GloVe-Embeddings/Day61_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-61-Word2Vec-and-GloVe-Embeddings/Day61_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-61-Word2Vec-and-GloVe-Embeddings/Day61_Practice_Solutions.ipynb) — share after class |
 
 ---
 
