@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Prepared so far: Day 1 – Day 61** (Modules 1–3 complete · deep learning and NLP lessons continue)
+**Prepared so far: Day 1 – Day 62** (Modules 1–3 complete · deep learning and NLP lessons continue)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -2040,6 +2040,22 @@ The 36-slide lesson uses one three-sentence corpus to reveal Word2Vec's sliding 
 | Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-61-Word2Vec-and-GloVe-Embeddings/Day61_Teaching_Notebook.ipynb) |
 | Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-61-Word2Vec-and-GloVe-Embeddings/Day61_Practice_Questions.ipynb) |
 | Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-61-Word2Vec-and-GloVe-Embeddings/Day61_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 62 — ML-Based Sentiment Classification
+
+A 39-slide visual project lesson follows real movie reviews from labels and a stratified train/validation/test split through tokenization, negation-aware stopword removal, lemmatization, Bag of Words, TF-IDF and mean Word2Vec or pretrained GloVe features. Editable diagrams show the words, matrices and worked TF-IDF weights. The teaching notebook downloads Cornell's 2,000-review polarity corpus through NLTK, fits a logistic-regression classifier for each representation, selects on validation F1, then reports the held-out test result once. GloVe is optional if its first-use download is unavailable. Practice and worked solutions reuse the same project.
+
+📁 [Day-62-ML-Based-Sentiment-Classification](Day-62-ML-Based-Sentiment-Classification)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-62-ML-Based-Sentiment-Classification/Day62_ML_Based_Sentiment_Classification.pptx) |
+| Compressed slides | [Download PDF](Day-62-ML-Based-Sentiment-Classification/Day62_ML_Based_Sentiment_Classification.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-62-ML-Based-Sentiment-Classification/Day62_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-62-ML-Based-Sentiment-Classification/Day62_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-62-ML-Based-Sentiment-Classification/Day62_Practice_Solutions.ipynb) — share after class |
 
 ---
 
