@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Prepared so far: Day 1 – Day 62** (Modules 1–3 complete · deep learning and NLP lessons continue)
+**Prepared so far: Day 1 – Day 66** (Modules 1–3 complete · deep learning and NLP lessons continue)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -2056,6 +2056,70 @@ A 39-slide visual project lesson follows real movie reviews from labels and a st
 | Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-62-ML-Based-Sentiment-Classification/Day62_Teaching_Notebook.ipynb) |
 | Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-62-ML-Based-Sentiment-Classification/Day62_Practice_Questions.ipynb) |
 | Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-62-ML-Based-Sentiment-Classification/Day62_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 63 — RNN and LSTM for Text Classification
+
+The 39-slide lesson continues the same 2,000 real movie reviews and 1,200/400/400 split from Day 62. Editable diagrams trace token order, a train-only vocabulary, IDs, padding, frozen 50-dimensional GloVe vectors, the RNN recurrence step by step, LSTM cell-state arithmetic, masked pooling, logits, training, validation and one final test report. The teaching notebook trains comparable PyTorch RNN and LSTM classifiers, selects each best checkpoint by validation macro-F1, and prints a confusion matrix, real mistakes and fresh predictions. The first run downloads the movie reviews and GloVe vectors. Practice and worked solutions use the same dataset.
+
+📁 [Day-63-RNN-LSTM-Text-Classification](Day-63-RNN-LSTM-Text-Classification)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-63-RNN-LSTM-Text-Classification/Day63_RNN_LSTM_Text_Classification.pptx) |
+| Compressed slides | [Download PDF](Day-63-RNN-LSTM-Text-Classification/Day63_RNN_LSTM_Text_Classification.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-63-RNN-LSTM-Text-Classification/Day63_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-63-RNN-LSTM-Text-Classification/Day63_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-63-RNN-LSTM-Text-Classification/Day63_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 64 — Attention Mechanism
+
+The 39-slide lesson builds attention from a query comparing with three keys. A slide-by-slide numeric example shows dot products, scaling, softmax, weighted values and the final context vector. Editable matrices then calculate every row of self attention before introducing causal masks, padding masks and multiple heads. The CPU-only teaching notebook reproduces the arithmetic in PyTorch, plots the weights, and inspects a two-head layer. Practice and solutions cover the same calculation. The example vectors are illustrative rather than trained sentiment features.
+
+📁 [Day-64-Attention-Mechanism](Day-64-Attention-Mechanism)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-64-Attention-Mechanism/Day64_Attention_Mechanism.pptx) |
+| Compressed slides | [Download PDF](Day-64-Attention-Mechanism/Day64_Attention_Mechanism.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-64-Attention-Mechanism/Day64_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-64-Attention-Mechanism/Day64_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-64-Attention-Mechanism/Day64_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 65 — Transformer Architecture Overview
+
+The 40-slide lesson redraws the full encoder–decoder Transformer with editable diagrams, then follows source tokens through embeddings, positions, multihead self attention, residual normalization and Feed Forward layers. The decoder walkthrough shows shifted targets, the causal mask, cross attention to encoder memory, output scores and four successive generation steps. The CPU-only PyTorch teaching notebook trains a small one-layer encoder–decoder model on a synthetic digit-copy task, prints tensor shapes and masks, compares teacher-forced token accuracy with complete greedy generation, and explains that this toy result is not a translation benchmark. Practice questions and worked solutions use the same example.
+
+📁 [Day-65-Transformer-Architecture-Overview](Day-65-Transformer-Architecture-Overview)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-65-Transformer-Architecture-Overview/Day65_Transformer_Architecture_Overview.pptx) |
+| Compressed slides | [Download PDF](Day-65-Transformer-Architecture-Overview/Day65_Transformer_Architecture_Overview.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-65-Transformer-Architecture-Overview/Day65_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-65-Transformer-Architecture-Overview/Day65_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-65-Transformer-Architecture-Overview/Day65_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 66 — BERT Basics via Hugging Face
+
+The 39-slide lesson shows BERT as a bidirectional Transformer encoder with a large editable architecture diagram. Visual walkthroughs cover WordPiece, `[CLS]` and `[SEP]`, token/position/segment embeddings, attention and padding masks, the 12-layer base encoder, classification head, pretraining and fine-tuning. The teaching notebook uses Hugging Face to fine-tune `bert-base-cased` on a small subset of the real Stanford IMDb movie-review dataset. It keeps the official test partition separate, selects the best checkpoint by validation F1, evaluates held-out reviews, inspects errors, predicts new reviews and saves model plus tokenizer. A read token can be supplied securely through Colab Secrets; the public dataset and checkpoint also work without a token. Use a GPU in Colab; first run downloads the dataset and model. Practice and solutions follow the same workflow.
+
+📁 [Day-66-BERT-Basics-via-Hugging-Face](Day-66-BERT-Basics-via-Hugging-Face)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-66-BERT-Basics-via-Hugging-Face/Day66_BERT_Basics_via_Hugging_Face.pptx) |
+| Compressed slides | [Download PDF](Day-66-BERT-Basics-via-Hugging-Face/Day66_BERT_Basics_via_Hugging_Face.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-66-BERT-Basics-via-Hugging-Face/Day66_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-66-BERT-Basics-via-Hugging-Face/Day66_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-66-BERT-Basics-via-Hugging-Face/Day66_Practice_Solutions.ipynb) — share after class |
 
 ---
 

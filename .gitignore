@@ -2,3 +2,7 @@
 Day-55-Building-a-CNN-for-Image-Classification/day55_data/
 Day-55-Building-a-CNN-for-Image-Classification/day55_cats_dogs_best.pt
 generated_images/
+*tracker*.xlsx
+*Tracker*.xlsx
+**/day66_bert_checkpoints/
+**/day66_bert_imdb_model/
