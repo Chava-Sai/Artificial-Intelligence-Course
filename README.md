@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Prepared so far: Day 1 – Day 66** (Modules 1–3 complete · deep learning and NLP lessons continue)
+**Prepared so far: Day 1 – Day 69** (Modules 1–3 complete · deep learning and NLP lessons continue)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -2120,6 +2120,54 @@ The 39-slide lesson shows BERT as a bidirectional Transformer encoder with a lar
 | Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-66-BERT-Basics-via-Hugging-Face/Day66_Teaching_Notebook.ipynb) |
 | Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-66-BERT-Basics-via-Hugging-Face/Day66_Practice_Questions.ipynb) |
 | Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-66-BERT-Basics-via-Hugging-Face/Day66_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 67 — Named Entity Recognition and POS Tagging
+
+The 38-slide lesson uses editable diagrams to label the same sentence by grammatical role and named entity. Students move from tokens and coarse/fine POS tags to entity boundaries, BIO tagging, adjacent entities, character offsets and exact-span evaluation. The teaching notebook uses spaCy's trained English pipeline for POS and NER, visualizes spans, and compares with a public Hugging Face BERT NER pipeline. It evaluates three tiny hand-labelled examples to demonstrate the calculation, not to claim benchmark performance. The notebooks download pretrained models on first run; no Hugging Face token or training is required. Practice and solutions include five short annotation and inspection tasks.
+
+📁 [Day-67-Named-Entity-Recognition-and-POS-Tagging](Day-67-Named-Entity-Recognition-and-POS-Tagging)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-67-Named-Entity-Recognition-and-POS-Tagging/Day67_Named_Entity_Recognition_and_POS_Tagging.pptx) |
+| Compressed slides | [Download PDF](Day-67-Named-Entity-Recognition-and-POS-Tagging/Day67_Named_Entity_Recognition_and_POS_Tagging.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-67-Named-Entity-Recognition-and-POS-Tagging/Day67_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-67-Named-Entity-Recognition-and-POS-Tagging/Day67_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-67-Named-Entity-Recognition-and-POS-Tagging/Day67_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 68 — What is GenAI and LLMs? Encoder-decoder and self-attention recap
+
+The 38-slide visual lesson starts with tokens and next-token probabilities, animates generation by adding one token per slide, then compares encoder-only, encoder-decoder and decoder-only Transformer layouts. A four-step translation walkthrough shows source memory, causal target masking and cross-attention. Query, key and value diagrams lead into the scaled dot-product formula and a two-key numerical example. The teaching notebook inspects actual token scores and generation with public DistilGPT2, computes toy attention and masks with NumPy, and runs public FLAN-T5-small for an encoder-decoder text-to-text demonstration. These small pretrained models may produce imperfect outputs; the notebook does not claim to train or benchmark them. First run downloads both checkpoints. Five practice tasks and solutions reinforce the workflow.
+
+📁 [Day-68-GenAI-LLMs-Encoder-Decoder-and-Self-Attention](Day-68-GenAI-LLMs-Encoder-Decoder-and-Self-Attention)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-68-GenAI-LLMs-Encoder-Decoder-and-Self-Attention/Day68_GenAI_LLMs_Encoder_Decoder_and_Self_Attention.pptx) |
+| Compressed slides | [Download PDF](Day-68-GenAI-LLMs-Encoder-Decoder-and-Self-Attention/Day68_GenAI_LLMs_Encoder_Decoder_and_Self_Attention.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-68-GenAI-LLMs-Encoder-Decoder-and-Self-Attention/Day68_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-68-GenAI-LLMs-Encoder-Decoder-and-Self-Attention/Day68_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-68-GenAI-LLMs-Encoder-Decoder-and-Self-Attention/Day68_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 69 — Prompt Design Fundamentals, Few-shot and Chain-of-thought
+
+The 38-slide lesson improves one vague support-note prompt in four visible stages: task, source context, constraints and JSON output. It then explains zero-shot, one-shot and few-shot classification with held-out tickets, followed by a worked arithmetic example, an independent check and a few-shot worked-solution prompt. The teaching notebook uses the Groq Python SDK with a key entered through hidden input at runtime. It compares actual responses from one model with low temperature, validates JSON and exact labels, and checks the arithmetic in Python. The model output is not prefilled and improvement is not guaranteed. The notebook makes about eleven calls on first run and caches unchanged requests in memory; practice and solutions include four tasks. First run requires your own Groq key.
+
+📁 [Day-69-Prompt-Design-Few-Shot-and-Chain-of-Thought](Day-69-Prompt-Design-Few-Shot-and-Chain-of-Thought)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-69-Prompt-Design-Few-Shot-and-Chain-of-Thought/Day69_Prompt_Design_Few_Shot_and_Chain_of_Thought.pptx) |
+| Compressed slides | [Download PDF](Day-69-Prompt-Design-Few-Shot-and-Chain-of-Thought/Day69_Prompt_Design_Few_Shot_and_Chain_of_Thought.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-69-Prompt-Design-Few-Shot-and-Chain-of-Thought/Day69_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-69-Prompt-Design-Few-Shot-and-Chain-of-Thought/Day69_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-69-Prompt-Design-Few-Shot-and-Chain-of-Thought/Day69_Practice_Solutions.ipynb) — share after class |
 
 ---
 
