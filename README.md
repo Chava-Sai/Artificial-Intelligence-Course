@@ -5,7 +5,7 @@
 Course materials for the Artificial Intelligence & Data Science programme — slides, teaching
 notebooks and practice sets, published session by session.
 
-**Prepared so far: Day 1 – Day 69** (Modules 1–3 complete · deep learning and NLP lessons continue)
+**Prepared so far: Day 1 – Day 71** (Modules 1–3 complete · deep learning and NLP lessons continue)
 
 *Day numbering is this repo's own running sequence; the bracketed topic references (2.1, 2.4, …) are the ones from the course syllabus.*
 
@@ -2171,6 +2171,38 @@ The 38-slide lesson improves one vague support-note prompt in four visible stage
 
 ---
 
+
+### Day 70 — Working with LLM APIs using Groq
+
+The 38-slide lesson explains the request/response lifecycle, API authentication, model discovery, generation settings, token usage, latency, conversation history, streaming, JSON validation and API error handling. Students use their own Groq API key through hidden runtime input; a separate OpenAI or Claude key is not needed. The teaching notebook prefers the Groq-hosted `openai/gpt-oss-20b` model when available, then selects a supported alternative from the models accessible to the key. It uses seven normal chat requests and finishes with a small campus helpdesk assistant. Free-tier access is subject to the account's actual model permissions and quotas. The practice and solutions notebooks include four tasks.
+
+📁 [Day-70-Working-with-LLM-APIs-Groq](Day-70-Working-with-LLM-APIs-Groq)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-70-Working-with-LLM-APIs-Groq/Day70_Working_with_LLM_APIs_Groq.pptx) |
+| Compressed slides | [Download PDF](Day-70-Working-with-LLM-APIs-Groq/Day70_Working_with_LLM_APIs_Groq.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-70-Working-with-LLM-APIs-Groq/Day70_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-70-Working-with-LLM-APIs-Groq/Day70_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-70-Working-with-LLM-APIs-Groq/Day70_Practice_Solutions.ipynb) — share after class |
+
+---
+
+### Day 71 — RAG Basics, Vector Databases and Embeddings
+
+The 39-slide lesson follows a fictional campus handbook from documents to overlapping chunks, 384-dimensional MiniLM sentence embeddings, cosine similarity, top-k retrieval, ChromaDB search, metadata filtering and a grounded answer with citations. Students compare exact NumPy search with a real local Chroma collection and evaluate Hit@1 and Hit@3 on six labeled questions. The notebook then builds an augmented prompt and optionally compares an answer without retrieval with a Groq-generated answer using the retrieved passages, including a question whose answer is missing from the handbook. All embedding and retrieval exercises run without an API key or GPU; the optional generation exercises require a Groq key and available quota. The practice and solutions notebooks include four tasks.
+
+📁 [Day-71-RAG-Vector-Databases-and-Embeddings](Day-71-RAG-Vector-Databases-and-Embeddings)
+
+| File | Link |
+|---|---|
+| PowerPoint | [Download PPTX](Day-71-RAG-Vector-Databases-and-Embeddings/Day71_RAG_Vector_Databases_and_Embeddings.pptx) |
+| Compressed slides | [Download PDF](Day-71-RAG-Vector-Databases-and-Embeddings/Day71_RAG_Vector_Databases_and_Embeddings.pdf) |
+| Teaching notebook | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-71-RAG-Vector-Databases-and-Embeddings/Day71_Teaching_Notebook.ipynb) |
+| Practice questions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-71-RAG-Vector-Databases-and-Embeddings/Day71_Practice_Questions.ipynb) |
+| Practice solutions | [Open in Colab](https://colab.research.google.com/github/Chava-Sai/Artificial-Intelligence-Course/blob/main/Day-71-RAG-Vector-Databases-and-Embeddings/Day71_Practice_Solutions.ipynb) — share after class |
+
+---
 
 ## Working with the notebooks
 
